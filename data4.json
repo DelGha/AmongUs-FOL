@@ -1,0 +1,31 @@
+{
+    "max_models": -1,
+    "dead_player": false,
+    "vents": true,
+    "players": ["red", "black"],
+    "tasks": [
+        "EmptyGarbage",
+        "FixWiring"
+    ],
+    "locations": [
+        {
+            "name": "Cafeteria",
+            "tasks": [
+                "EmptyGarbage",
+                "FixWiring"
+            ]
+        },
+        {
+            "name": "Security",
+            "tasks": [
+                "FixWiring"
+            ]
+        }
+    ],
+    "template": "template4.in",
+    "messages": [
+        "didTask({player}, {task}) & task({location}, {task})",
+        "vent({player}, {location})",
+        "-vent({player}, {location})"
+    ]
+}
